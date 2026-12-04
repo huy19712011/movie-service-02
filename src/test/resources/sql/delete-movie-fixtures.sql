@@ -1,0 +1,1 @@
+DELETE FROM movie WHERE id >= 1000;
